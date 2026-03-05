@@ -1,0 +1,9 @@
+# Ignore model binaries
+models/random_forest_model.pkl
+models/*.h5
+
+# Ignore large datasets
+*.csv
+data/
+
+__pycache__/
